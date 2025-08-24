@@ -26,7 +26,6 @@ async function getParty(id) {
 }
 
 // Components
-const app = document.querySelector("#app");
 
 // Show party daetails when clicked
 function partyItem(party) {
@@ -72,6 +71,7 @@ function SelectedParty() {
   return section;
 }
 
+// Render
 function render() {
   const app = document.querySelector("#app");
   app.innerHTML = `
